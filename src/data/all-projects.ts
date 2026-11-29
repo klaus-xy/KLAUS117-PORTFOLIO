@@ -140,7 +140,7 @@ export const AllProjects: Project[] = [
     techStack: ["Unity", "C#"],
     category: "Game Dev",
     role: "Game Developer",
-    date: "2025",
+    date: "2026",
     links: [
       {
         label: "Demo",
