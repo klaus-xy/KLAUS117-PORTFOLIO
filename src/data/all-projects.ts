@@ -136,7 +136,7 @@ export const AllProjects: Project[] = [
       "Blending a retro-futuristic aesthetic with time-themed mechanics, the project explores responsive shooting, dynamic visual effects, and increasingly challenging gameplay.",
     ],
     trailerUrl:
-      "/videos/project-showcases/chrono-mancers/chronomancers-gameplay.mp4",
+      "/videos/project-showcases/chrono-mancers/chronomancers-trailer.mp4",
     techStack: ["Unity", "C#"],
     category: "Game Dev",
     role: "Game Developer",
@@ -185,18 +185,33 @@ export const AllProjects: Project[] = [
         sectionTitle: "Reactive Grid System",
       },
       {
+        image: "/images/projects/chronomancers/active-blackhole.png",
+        description:
+          "Grid influencers: any object can continuously push or pull on the reactive grid while it's active, from the player ship's wake to enemies, bullets and pickups. Here a black hole bends the whole grid toward its core.",
+        sectionIndex: 5,
+        sectionTitle: "Grid Influencers",
+      },
+      {
         image: "/images/projects/chronomancers/gameplay-02.png",
         description:
           "Chaining hits into a combo streak that feeds into the high-score system.",
-        sectionIndex: 5,
+        sectionIndex: 6,
         sectionTitle: "Combo & Score System",
       },
+      // Hidden for now.
+      // {
+      //   image: "/images/projects/chronomancers/run-end.png",
+      //   description:
+      //     "End-of-run explosion as the clock runs out, triggering the save system to record the final score.",
+      //   sectionIndex: 6,
+      //   sectionTitle: "End-of-Run & Save System",
+      // },
       {
-        image: "/images/projects/chronomancers/run-end.png",
+        image: "/images/projects/chronomancers/in-run-buffs.png",
         description:
-          "End-of-run explosion as the clock runs out, triggering the save system to record the final score.",
-        sectionIndex: 6,
-        sectionTitle: "End-of-Run & Save System",
+          "In-run buffs: the run pauses and offers three random buffs across Time, Weapon and Damage, such as Time Lock slowing the clock's drain. The pick lasts for the rest of the run.",
+        sectionIndex: 7,
+        sectionTitle: "In-Run Buffs",
       },
     ],
   },
