@@ -12,6 +12,7 @@ import {
   Laptop2,
   Globe,
   Wand,
+  FlaskConical,
 } from "lucide-react";
 
 const CATEGORY_ICONS: Record<ProjectCategory, LucideIcon> = {
@@ -19,6 +20,7 @@ const CATEGORY_ICONS: Record<ProjectCategory, LucideIcon> = {
   "Game Dev": Gamepad2,
   // Hardware: Cpu,
   // "3D Modeling": Box,
+  Prototypes: FlaskConical,
   "Side Quests": Wand,
 };
 

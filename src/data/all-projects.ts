@@ -9,6 +9,7 @@ export const PROJECT_CATEGORIES = [
   "Game Dev",
   // "Hardware",
   // "3D Modeling",
+  "Prototypes",
   "Side Quests",
 ] as const;
 
@@ -226,7 +227,7 @@ export const AllProjects: Project[] = [
     ],
     techStack: ["Unity", "C#"],
     trailerUrl: "/videos/project-showcases/project-xox/long-weekend.mp4",
-    category: "Game Dev",
+    category: "Prototypes",
     role: "Game Developer",
     date: "2025",
     links: [
@@ -531,7 +532,7 @@ export const AllProjects: Project[] = [
       "It features a custom character controller built on Unity's Input System, an interaction system for weapon pickups and real-time world interaction, a modular weapon system supporting primary, secondary, and super weapons, a finite state machine (FSM) AI architecture where each enemy transitions independently between states, a procedural wave generation system driven by a custom weighted probability algorithm that scales difficulty over time, and a HUD/UI system built with Unity UI Toolkit.",
     ],
     trailerUrl: "/videos/project-showcases/project-astro/trailer.mp4",
-    category: "Game Dev",
+    category: "Prototypes",
     role: "Game Developer",
     date: "2023",
     techStack: ["Unity", "C#"],
@@ -804,18 +805,27 @@ export const AllProjects: Project[] = [
     ],
   },
 
-  // :::: PROJECT ::/ PHASE-SHIFT :::: //
-  // Hidden for now — add real details before uncommenting and listing.
-  // {
-  //   slug: "phase-shift",
-  //   name: "PROJECT ::/ PHASE-SHIFT",
-  //   description: "Details for this project are coming soon.",
-  //   category: "Game Dev",
-  //   role: "Game Developer",
-  //   date: "2025",
-  //   links: [],
-  //   showcase: [],
-  // },
+  // :::: PROJECT ::/ ZERO :::: //
+  {
+    slug: "project-zero",
+    name: "PROJECT ::/ ZERO",
+    trailerUrl: "/videos/project-showcases/project-zero/hero-bg.mp4",
+    description: [
+      "PROJECT ::/ ZERO is a 2.5D puzzle-platformer prototype built around shifting between two versions of reality. Flip the world's phase and platforms, bridges, doors, walls and environment change state, so the path forward depends on which reality you're in.",
+    ],
+    category: "Prototypes",
+    role: "Game Developer",
+    date: "2026",
+    links: [],
+    showcase: [
+      {
+        video:
+          "/videos/project-showcases/project-zero/project-zero-trailer.mov",
+        sectionIndex: 1,
+        sectionTitle: "Trailer",
+      },
+    ],
+  },
 
   // :::: PROJECT OVR // DRV :::: //
   // {
